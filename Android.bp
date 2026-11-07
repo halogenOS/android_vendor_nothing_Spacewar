@@ -22270,6 +22270,7 @@ cc_prebuilt_binary {
 
 cc_prebuilt_binary {
     name: "qcrilNrd",
+    replaces: ["//hardware/ril/rild:rild"],
     owner: "nothing",
     target: {
         android_arm64: {
