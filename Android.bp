@@ -14,6 +14,22 @@ soong_namespace {
     ],
 }
 
+package {
+    default_applicable_licenses: ["Spacewar-unfree"],
+    default_public_source: "Spacewar-muppets",
+}
+
+license {
+    name: "Spacewar-unfree",
+    license_kinds: ["unfree"],
+}
+
+public_source {
+    name: "Spacewar-muppets",
+    git: "https://github.com/TheMuppets/proprietary_vendor_nothing_Spacewar",
+    commit: "dfb1065b3bb43b9c9b00a7efde5e50b12a59ad24",
+}
+
 cc_prebuilt_library_shared {
     name: "vendor.qti.diaghal-V1-ndk",
     owner: "nothing",
