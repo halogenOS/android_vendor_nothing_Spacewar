@@ -23925,3 +23925,135 @@ install_symlink {
     installed_location: "lib64/rfsa/adsp/libsns_low_lat_stream_skel.so",
     symlink_target: "/vendor/lib/rfsa/adsp/libsns_low_lat_stream_skel.so",
 }
+
+public_source {
+    name: "Spacewar-crdroid",
+    git: "https://github.com/crdroidandroid/proprietary_vendor_nothing_Spacewar",
+    commit: "64897f5a1b8bc42d2088cf18fb0386c99846d639",
+}
+
+public_source_file {
+    src: "radio/abl.img",
+    from: "Spacewar-crdroid",
+    path: "radio/abl.img",
+    sha256: "23bc95f3d6a31ba83b73b990209a46c5fe8fabffc571b79b79c2300956057070",
+}
+
+public_source_file {
+    src: "radio/aop.img",
+    from: "Spacewar-crdroid",
+    path: "radio/aop.img",
+    sha256: "cb1b2080edb355c8d375fffcc31c55da5d2ce91cd8aeb29be40a9d4d0ab2eb41",
+}
+
+public_source_file {
+    src: "radio/bluetooth.img",
+    from: "Spacewar-crdroid",
+    path: "radio/bluetooth.img",
+    sha256: "66719f51a44305de97c032f020d18425a97ee3fdaf175154812bd6d6d6b209e9",
+}
+
+public_source_file {
+    src: "radio/cpucp.img",
+    from: "Spacewar-crdroid",
+    path: "radio/cpucp.img",
+    sha256: "e8a0adb26548da2d3513c60fd2c4a34f5c09cf90657932c0d17b72e4b12b9449",
+}
+
+public_source_file {
+    src: "radio/devcfg.img",
+    from: "Spacewar-crdroid",
+    path: "radio/devcfg.img",
+    sha256: "0bc58ad06df8923cc5ff6d8641058e68517f0f7b20ba651b0b0d2a67a6b5704a",
+}
+
+public_source_file {
+    src: "radio/dsp.img",
+    from: "Spacewar-crdroid",
+    path: "radio/dsp.img",
+    sha256: "a208348a3ce78f979ce5bbbe82d9329d51f26a6f235777bce4617622471c10bd",
+}
+
+public_source_file {
+    src: "radio/featenabler.img",
+    from: "Spacewar-crdroid",
+    path: "radio/featenabler.img",
+    sha256: "59691bd63945c85f6d9928596b97c0ac08e112578fdf57c691330aea44dd84fd",
+}
+
+public_source_file {
+    src: "radio/hyp.img",
+    from: "Spacewar-crdroid",
+    path: "radio/hyp.img",
+    sha256: "f6dae85c84494edd314e5c935d8c5235414b422e60cd5c1f9733984e65cb360f",
+}
+
+public_source_file {
+    src: "radio/imagefv.img",
+    from: "Spacewar-crdroid",
+    path: "radio/imagefv.img",
+    sha256: "576f9ed79f7b45cc76d067d48a1bde1344c072ed988e6958cf1f118c23ff90bb",
+}
+
+public_source_file {
+    src: "radio/keymaster.img",
+    from: "Spacewar-crdroid",
+    path: "radio/keymaster.img",
+    sha256: "74dfa916807ebb36ddf498e5fee3b28b792586062c0c9a580c3568574eec4dc2",
+}
+
+public_source_file {
+    src: "radio/modem.img",
+    from: "Spacewar-crdroid",
+    path: "radio/modem.img",
+    sha256: "66851aea58cd4a624cbbcae759cb6df8115f81e10338883dab135f0d11b586ab",
+}
+
+public_source_file {
+    src: "radio/multiimgoem.img",
+    from: "Spacewar-crdroid",
+    path: "radio/multiimgoem.img",
+    sha256: "58db3dc6d1b48038c78d07e09672f21ab6d020718c0cccb0b661f7eba60bdba2",
+}
+
+public_source_file {
+    src: "radio/qupfw.img",
+    from: "Spacewar-crdroid",
+    path: "radio/qupfw.img",
+    sha256: "61d234819fccd61f2975e43cbd4ab7f86d17ebf65d142a3b8fef892db2409993",
+}
+
+public_source_file {
+    src: "radio/shrm.img",
+    from: "Spacewar-crdroid",
+    path: "radio/shrm.img",
+    sha256: "d8bd3ce07a2e5ae131a7afa0d94b6910622b463adc27e933abcf5e2377bbbf84",
+}
+
+public_source_file {
+    src: "radio/tz.img",
+    from: "Spacewar-crdroid",
+    path: "radio/tz.img",
+    sha256: "560741cfd8f82c03e58c350a18cfd25362a76b86b7147cabca2bd10a4c6ee57f",
+}
+
+public_source_file {
+    src: "radio/uefisecapp.img",
+    from: "Spacewar-crdroid",
+    path: "radio/uefisecapp.img",
+    sha256: "acd17382d65afa30f5efeab0c431d2dc42b57b46ec3b17be368a4c6c59262dac",
+}
+
+public_source_file {
+    src: "radio/xbl_config.img",
+    from: "Spacewar-crdroid",
+    path: "radio/xbl_config.img",
+    sha256: "72a0b4aaa109a6719c7972907efc999f37a38336964f73979019b4a35e633b7c",
+}
+
+public_source_file {
+    src: "radio/xbl.img",
+    from: "Spacewar-crdroid",
+    path: "radio/xbl.img",
+    sha256: "ad349542f3203bace94a00e37b5da3d46b9607ad23880f5292c54cb307800e5f",
+}
